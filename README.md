@@ -1,6 +1,5 @@
 <h1 align="center">Hi 👋, I'm Sumit</h1>
 
-<h3 align="center">🚀 Full Stack Developer in Progress</h3>
 
 <p align="center">
 Passionate about building modern, responsive, and user-friendly web applications.
